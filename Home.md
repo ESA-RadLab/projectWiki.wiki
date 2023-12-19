@@ -48,6 +48,7 @@ Link to GitHub repository with more documentation: https://github.com/ESA-RadLab
 ## Full2 Crowd sourcing abstract screening (ONGOING)
 
 ## Full3 Ai full text screening
+
 **Objective:** Given an any pdf of a research paper this model should answer the exclusion/inclusion criteria questions, specified in the corresponding decision tree. If the model performs this well enough it can be used to make include/exclude decisions based on the full data. As the amount of data from the pre phase is really limited (around 150 papers per topic) the approach should be few shot or zero shot learning.
 
 **Code and documentation:** https://github.com/ESA-RadLab/FullTextTagging.git
